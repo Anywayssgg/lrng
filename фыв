@@ -1,0 +1,9 @@
+import time
+st =time.time()
+n= 100000
+a = list(range(n))
+s = sum(a)
+5000 in a
+del a[-10000:]
+t = time.time()
+print(time.time()-st)
