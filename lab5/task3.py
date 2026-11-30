@@ -1,22 +1,19 @@
 """
-Имя: total_price
-Сигнатура: total_price(price: float | int, /, quantity: int = 1, *, discount: float | int = 0) -> float
-Что получает: неотрицательную цену price, положительное целое количество quantity и скидку discount от 0 до 100.
-Что возвращает: итоговую стоимость покупки с учётом количества и скидки.
-Пример: total_price(100, quantity=2, discount=10) -> 180.0
-Меняет ли переданные данные: нет.
-
-Имя: sum_prices
-Сигнатура: sum_prices(*prices: float | int) -> float | int
-Что получает: произвольное количество цен (чисел).
-Что возвращает: сумму переданных цен (или 0, если аргументы не переданы).
-Пример: sum_prices(10, 20, 5) -> 35
-Меняет ли переданные данные: нет.
-
-Имя: product_card
-Сигнатура: product_card(name: str, **fields) -> dict
-Что получает: название товара name и произвольные именованные поля fields.
-Что возвращает: новый словарь с ключом "name" и всеми переданными полями.
-Пример: product_card("Кабель", price=100) -> {"name": "Кабель", "price": 100}
-Меняет ли переданные данные: нет.
+Имя: move_requests
+Сигнатура: move_requests(source: list[Request], destination: list[Request], required_tags: set[str]) ->
+-> list[Request]
+Что получает: список заявок source, список destination и множество обязательных
+ тегов required_tags (множество строк).
+Что возвращает: изменённый список destination, дополненный заявками, у
+ которых множество tags содержит все теги из required_tags.
+Пример:
+  До: source = [a, b], destination = [c], required_tags = {"python", "backend"}
+      (где a = {"title": "Установка", "tags": {"python", "dependencies"}},
+           b = {"title": "Медленный API", "tags": {"python", "backend"}},
+           c = {"title": "Логи", "tags": {"backend"}})
+  После: move_requests(source, destination, required_tags) -> [c, b], при этом source == [a], destination == [c, b].
+Меняет ли переданные данные: да, изменяет оба списка на 
+месте (удаляет подходящие заявки из source и добавляет их в конец destination с сохранением порядка).
+Ошибка: если required_tags не является множеством (set) или содержит
+ нестроковый элемент, вызывает TypeError.
 """
