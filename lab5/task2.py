@@ -25,3 +25,22 @@ assert product_card("Мышь", price=500, wireless=True) == {
     "price": 500,
     "wireless": True,
 }
+
+
+
+assert total_price(250, 4) == 1000
+
+assert total_price(200, quantity=3, discount=25) == 450
+
+assert sum_prices(15, 35, 50, 100) == 200
+
+assert product_card("Клавиатура", price=1500, mechanical=True) == {
+    "name": "Клавиатура",
+    "price": 1500,
+    "mechanical": True,
+}
+
+
+# total_price(price=100)
+
+# total_price(100, 2, 10)

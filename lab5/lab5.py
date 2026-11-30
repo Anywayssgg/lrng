@@ -67,10 +67,10 @@ assert product_card("Мышь", price=500, wireless=True) == {
 """
 Имя: total_price
 Сигнатура: total_price(price: float | int, /, quantity: int = 1, *, discount: float | int = 0) -> float
-Что получает: неотрицательную цену price (только позиционно), положительное целое количество quantity и скидку discount от 0 до 100 (только по имени).
+Что получает: неотрицательную цену price, положительное целое количество quantity и скидку discount от 0 до 100.
 Что возвращает: итоговую стоимость покупки с учётом количества и скидки.
 Пример: total_price(100, quantity=2, discount=10) -> 180.0
-Меняет ли переданные данные: нет (списки не используются).
+Меняет ли переданные данные: нет.
 
 Имя: sum_prices
 Сигнатура: sum_prices(*prices: float | int) -> float | int
