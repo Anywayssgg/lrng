@@ -4,7 +4,7 @@
  
 :white_check_mark:##*lab4 содержит 7 заданий лаб работы 4 по теме "Циклы, enumerate(), zip и comprehensions"*
 
-:negative_squared_cross_mark:##*lab5"*
+:white_check_mark:##*lab5 содержит 7 заданий лаб работы 5 по теме "Функции, исключения, тесты и качество кода"*
 
 :negative_squared_cross_mark:##*lab6"*
 
