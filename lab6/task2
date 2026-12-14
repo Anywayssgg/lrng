@@ -1,0 +1,20 @@
+class DraftComputerFixed:
+    def __init__(self, name: str):
+        self.name = name
+        self.components: list[str] = []
+
+    def add_component(self, component: str) -> None:
+        self.components.append(component)
+
+
+first = DraftComputerFixed("Учебный ПК")
+second = DraftComputerFixed("Сервер")
+
+
+first.add_component("SSD")
+
+
+DraftComputerFixed.add_component(second, "SSD")
+
+print(first.components)
+print(second.components)
