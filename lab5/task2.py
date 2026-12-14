@@ -41,6 +41,6 @@ assert product_card("Клавиатура", price=1500, mechanical=True) == {
 }
 
 
-total_price(price=100)
+# total_price(price=100)
 
 # total_price(100, 2, 10)
