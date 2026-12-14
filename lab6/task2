@@ -18,3 +18,24 @@ DraftComputerFixed.add_component(second, "SSD")
 
 print(first.components)
 print(second.components)
+
+
+
+
+
+
+first = DraftComputerFixed("Учебный ПК")
+second = DraftComputerFixed("Сервер")
+first.add_component("SSD")
+
+print("До добавления room")
+print(first.__dict__)
+print( second.__dict__)
+
+
+first.room = "204"  
+
+print("\nПосле добавления room")
+print(first.__dict__)
+print(second.__dict__)
+print(hasattr(second, "room"))
